@@ -1,0 +1,10 @@
+streamlit>=1.40
+langgraph>=0.2.0
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+langchain-chroma
+langchain-tavily
+chromadb
+pypdf
+pydantic
